@@ -75,8 +75,9 @@ function solveSecretAndDetect(json) {
 }
 
 
-const input = JSON.parse(fs.readFileSync("user.json", "utf8"));
+const input = JSON.parse(fs.readFileSync("catalog.json", "utf8"));
 const result = solveSecretAndDetect(input);
+
 
 console.log(" Secret Key (constant term) =", result.secret);
 console.log(" Correct Shares =", result.good);
